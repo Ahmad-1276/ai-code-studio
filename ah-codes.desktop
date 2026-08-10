@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Ah Codes
+Comment=Free AI-Powered Coding Assistant
+Exec=bash -c 'cd /home/ahmad/Documents/Default\ Project/ai-code-studio && ./start.sh'
+Icon=/home/ahmad/Documents/Default Project/ai-code-studio/icons/ah-codes.png
+Terminal=false
+Categories=Development;IDE;
+Keywords=code;ai;editor;development;ah codes;
+StartupNotify=true
+StartupWMClass=Ah Codes
+Path=/home/ahmad/Documents/Default Project/ai-code-studio

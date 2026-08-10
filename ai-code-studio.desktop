@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=AI Code Studio
+Comment=Free AI-Powered Coding Assistant
+Exec=bash -c 'cd "%k" && ./start.sh'
+Icon=utilities-terminal
+Terminal=true
+Categories=Development;IDE;
+Keywords=code;ai;editor;development;
+StartupNotify=true
+Path=/home/ahmad/Documents/Default Project/ai-code-studio
