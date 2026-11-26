@@ -4,7 +4,7 @@ A free, open-source AI-powered coding assistant with a VS Code-like interface. U
 
 ![AI Code Studio](https://img.shields.io/badge/AI-Code%20Studio-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
-![Models](https://models.io/badge/models-free-orange)
+![Models](https://img.shields.io/badge/models-free-orange)
 
 ## Features
 
